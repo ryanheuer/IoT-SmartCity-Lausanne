@@ -4,7 +4,7 @@ A portable, battery-powered station that measures air quality, temperature, humi
 
 Built around an **Arduino UNO R4 WiFi**. Data is sent to **ThingSpeak** over a phone hotspot, and a single-page web app draws it as colored zones on a map of Switzerland.
 
-> **Live map:** https://ryanprivat09.github.io/IoT-SmartCity-Lausanne/
+> **Live map:** https://ryanheuer.github.io/IoT-SmartCity-Lausanne/
 
 ## How it works
 
